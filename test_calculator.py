@@ -1,5 +1,6 @@
 import pytest
-from calculator import add, subtract, multiply, divide, power, average
+from calculator import add, subtract, multiply, divide, power, factorial, average, percent
+
 
 def test_add():
     assert add(2, 3) == 5
@@ -20,6 +21,14 @@ def test_multiply():
 
 def test_power():
     assert power(2, 3) == 8
+
+
+def test_factorial():
+    assert factorial(0) == 1
+    assert factorial(1) == 1
+    assert factorial(5) == 120
+    with pytest.raises(ValueError):
+        factorial(-1)
 
 def test_average():
     assert average([2, 4, 6]) == 4
