@@ -36,3 +36,6 @@ def maximum(numbers):
     if len(numbers) == 0:
         raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
     return max(numbers)
+
+def square(a):
+    return multiply(a, a)
